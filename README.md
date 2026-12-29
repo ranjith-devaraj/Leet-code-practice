@@ -14,4 +14,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ranjith-devaraj/Leet-code-practice/tree/master/0003-longest-substring-without-repeating-characters) |
+## Array
+|  |
+| ------- |
+| [1014-best-sightseeing-pair](https://github.com/ranjith-devaraj/Leet-code-practice/tree/master/1014-best-sightseeing-pair) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1014-best-sightseeing-pair](https://github.com/ranjith-devaraj/Leet-code-practice/tree/master/1014-best-sightseeing-pair) |
 <!---LeetCode Topics End-->
